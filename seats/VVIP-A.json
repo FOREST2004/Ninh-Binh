@@ -1,0 +1,2379 @@
+{
+  "zoneId": "VVIP-A",
+  "categories": [
+    {
+      "id": "VVIP-A",
+      "available": {
+        "size": [
+          20,
+          20
+        ],
+        "style": {
+          "color": "#6c983f",
+          "image": "seat.png"
+        }
+      },
+      "reserved": {
+        "size": [
+          20,
+          20
+        ],
+        "style": {
+          "color": "#818181",
+          "image": "seat-reserved.png"
+        }
+      },
+      "blocked": {
+        "size": [
+          20,
+          20
+        ],
+        "style": {
+          "color": "#818181",
+          "image": "seat-reserved.png"
+        }
+      },
+      "selected": {
+        "size": [
+          20,
+          20
+        ],
+        "style": {
+          "color": "#f2791c",
+          "image": "seat-selected.png"
+        }
+      }
+    }
+  ],
+  "seats": [
+    {
+      "p": [
+        337.85,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.9",
+      "name": "A.9",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "9"
+    },
+    {
+      "p": [
+        361.32,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.11",
+      "name": "A.11",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "11"
+    },
+    {
+      "p": [
+        384.79,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.13",
+      "name": "A.13",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "13"
+    },
+    {
+      "p": [
+        408.25,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.15",
+      "name": "A.15",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "15"
+    },
+    {
+      "p": [
+        431.72,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.17",
+      "name": "A.17",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "17"
+    },
+    {
+      "p": [
+        173.59,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.6",
+      "name": "A.6",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "6"
+    },
+    {
+      "p": [
+        150.12,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.8",
+      "name": "A.8",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "8"
+    },
+    {
+      "p": [
+        126.65,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.10",
+      "name": "A.10",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "10"
+    },
+    {
+      "p": [
+        103.19,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.12",
+      "name": "A.12",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "12"
+    },
+    {
+      "p": [
+        79.72,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.14",
+      "name": "A.14",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "14"
+    },
+    {
+      "p": [
+        56.25,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.16",
+      "name": "A.16",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "16"
+    },
+    {
+      "p": [
+        32.79,
+        10,
+        0
+      ],
+      "id": "VVIP-A_A.18",
+      "name": "A.18",
+      "category": "VVIP-A",
+      "row": "A.",
+      "col": "18"
+    },
+    {
+      "p": [
+        337.85,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.9",
+      "name": "B.9",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "9"
+    },
+    {
+      "p": [
+        361.32,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.11",
+      "name": "B.11",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "11"
+    },
+    {
+      "p": [
+        384.79,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.13",
+      "name": "B.13",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "13"
+    },
+    {
+      "p": [
+        408.25,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.15",
+      "name": "B.15",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "15"
+    },
+    {
+      "p": [
+        431.72,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.17",
+      "name": "B.17",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "17"
+    },
+    {
+      "p": [
+        173.59,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.6",
+      "name": "B.6",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "6"
+    },
+    {
+      "p": [
+        150.12,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.8",
+      "name": "B.8",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "8"
+    },
+    {
+      "p": [
+        126.65,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.10",
+      "name": "B.10",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "10"
+    },
+    {
+      "p": [
+        103.19,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.12",
+      "name": "B.12",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "12"
+    },
+    {
+      "p": [
+        79.72,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.14",
+      "name": "B.14",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "14"
+    },
+    {
+      "p": [
+        56.25,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.16",
+      "name": "B.16",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "16"
+    },
+    {
+      "p": [
+        32.79,
+        40,
+        0
+      ],
+      "id": "VVIP-A_B.18",
+      "name": "B.18",
+      "category": "VVIP-A",
+      "row": "B.",
+      "col": "18"
+    },
+    {
+      "p": [
+        337.85,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.9",
+      "name": "C.9",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "9"
+    },
+    {
+      "p": [
+        361.32,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.11",
+      "name": "C.11",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "11"
+    },
+    {
+      "p": [
+        384.79,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.13",
+      "name": "C.13",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "13"
+    },
+    {
+      "p": [
+        408.25,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.15",
+      "name": "C.15",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "15"
+    },
+    {
+      "p": [
+        431.72,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.17",
+      "name": "C.17",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "17"
+    },
+    {
+      "p": [
+        173.59,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.6",
+      "name": "C.6",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "6"
+    },
+    {
+      "p": [
+        150.12,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.8",
+      "name": "C.8",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "8"
+    },
+    {
+      "p": [
+        126.65,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.10",
+      "name": "C.10",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "10"
+    },
+    {
+      "p": [
+        103.19,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.12",
+      "name": "C.12",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "12"
+    },
+    {
+      "p": [
+        79.72,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.14",
+      "name": "C.14",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "14"
+    },
+    {
+      "p": [
+        56.25,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.16",
+      "name": "C.16",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "16"
+    },
+    {
+      "p": [
+        32.79,
+        70,
+        0
+      ],
+      "id": "VVIP-A_C.18",
+      "name": "C.18",
+      "category": "VVIP-A",
+      "row": "C.",
+      "col": "18"
+    },
+    {
+      "p": [
+        267.45,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.1",
+      "name": "F.1",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "1"
+    },
+    {
+      "p": [
+        290.92,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.3",
+      "name": "F.3",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "3"
+    },
+    {
+      "p": [
+        314.39,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.5",
+      "name": "F.5",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "5"
+    },
+    {
+      "p": [
+        337.85,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.7",
+      "name": "F.7",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "7"
+    },
+    {
+      "p": [
+        361.32,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.9",
+      "name": "F.9",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "9"
+    },
+    {
+      "p": [
+        384.79,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.11",
+      "name": "F.11",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "11"
+    },
+    {
+      "p": [
+        408.25,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.13",
+      "name": "F.13",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "13"
+    },
+    {
+      "p": [
+        431.72,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.15",
+      "name": "F.15",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "15"
+    },
+    {
+      "p": [
+        455.19,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.17",
+      "name": "F.17",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "17"
+    },
+    {
+      "p": [
+        197.05,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.2",
+      "name": "F.2",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "2"
+    },
+    {
+      "p": [
+        173.59,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.4",
+      "name": "F.4",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "4"
+    },
+    {
+      "p": [
+        150.12,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.6",
+      "name": "F.6",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "6"
+    },
+    {
+      "p": [
+        126.65,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.8",
+      "name": "F.8",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "8"
+    },
+    {
+      "p": [
+        103.19,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.10",
+      "name": "F.10",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "10"
+    },
+    {
+      "p": [
+        79.72,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.12",
+      "name": "F.12",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "12"
+    },
+    {
+      "p": [
+        56.25,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.14",
+      "name": "F.14",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "14"
+    },
+    {
+      "p": [
+        32.79,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.16",
+      "name": "F.16",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "16"
+    },
+    {
+      "p": [
+        9.32,
+        220,
+        0
+      ],
+      "id": "VVIP-A_F.18",
+      "name": "F.18",
+      "category": "VVIP-A",
+      "row": "F.",
+      "col": "18"
+    },
+    {
+      "p": [
+        267.45,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.1",
+      "name": "G.1",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "1"
+    },
+    {
+      "p": [
+        290.92,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.3",
+      "name": "G.3",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "3"
+    },
+    {
+      "p": [
+        314.39,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.5",
+      "name": "G.5",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "5"
+    },
+    {
+      "p": [
+        337.85,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.7",
+      "name": "G.7",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "7"
+    },
+    {
+      "p": [
+        361.32,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.9",
+      "name": "G.9",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "9"
+    },
+    {
+      "p": [
+        384.79,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.11",
+      "name": "G.11",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "11"
+    },
+    {
+      "p": [
+        408.25,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.13",
+      "name": "G.13",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "13"
+    },
+    {
+      "p": [
+        431.72,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.15",
+      "name": "G.15",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "15"
+    },
+    {
+      "p": [
+        455.19,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.17",
+      "name": "G.17",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "17"
+    },
+    {
+      "p": [
+        197.05,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.2",
+      "name": "G.2",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "2"
+    },
+    {
+      "p": [
+        173.59,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.4",
+      "name": "G.4",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "4"
+    },
+    {
+      "p": [
+        150.12,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.6",
+      "name": "G.6",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "6"
+    },
+    {
+      "p": [
+        126.65,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.8",
+      "name": "G.8",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "8"
+    },
+    {
+      "p": [
+        103.19,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.10",
+      "name": "G.10",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "10"
+    },
+    {
+      "p": [
+        79.72,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.12",
+      "name": "G.12",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "12"
+    },
+    {
+      "p": [
+        56.25,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.14",
+      "name": "G.14",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "14"
+    },
+    {
+      "p": [
+        32.79,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.16",
+      "name": "G.16",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "16"
+    },
+    {
+      "p": [
+        9.32,
+        250,
+        0
+      ],
+      "id": "VVIP-A_G.18",
+      "name": "G.18",
+      "category": "VVIP-A",
+      "row": "G.",
+      "col": "18"
+    },
+    {
+      "p": [
+        267.45,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.1",
+      "name": "H.1",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "1"
+    },
+    {
+      "p": [
+        290.92,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.3",
+      "name": "H.3",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "3"
+    },
+    {
+      "p": [
+        314.39,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.5",
+      "name": "H.5",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "5"
+    },
+    {
+      "p": [
+        337.85,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.7",
+      "name": "H.7",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "7"
+    },
+    {
+      "p": [
+        361.32,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.9",
+      "name": "H.9",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "9"
+    },
+    {
+      "p": [
+        384.79,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.11",
+      "name": "H.11",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "11"
+    },
+    {
+      "p": [
+        408.25,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.13",
+      "name": "H.13",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "13"
+    },
+    {
+      "p": [
+        431.72,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.15",
+      "name": "H.15",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "15"
+    },
+    {
+      "p": [
+        455.19,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.17",
+      "name": "H.17",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "17"
+    },
+    {
+      "p": [
+        197.05,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.2",
+      "name": "H.2",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "2"
+    },
+    {
+      "p": [
+        173.59,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.4",
+      "name": "H.4",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "4"
+    },
+    {
+      "p": [
+        150.12,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.6",
+      "name": "H.6",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "6"
+    },
+    {
+      "p": [
+        126.65,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.8",
+      "name": "H.8",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "8"
+    },
+    {
+      "p": [
+        103.19,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.10",
+      "name": "H.10",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "10"
+    },
+    {
+      "p": [
+        79.72,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.12",
+      "name": "H.12",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "12"
+    },
+    {
+      "p": [
+        56.25,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.14",
+      "name": "H.14",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "14"
+    },
+    {
+      "p": [
+        32.79,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.16",
+      "name": "H.16",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "16"
+    },
+    {
+      "p": [
+        9.32,
+        280,
+        0
+      ],
+      "id": "VVIP-A_H.18",
+      "name": "H.18",
+      "category": "VVIP-A",
+      "row": "H.",
+      "col": "18"
+    },
+    {
+      "p": [
+        267.45,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.1",
+      "name": "I.1",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "1"
+    },
+    {
+      "p": [
+        290.92,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.3",
+      "name": "I.3",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "3"
+    },
+    {
+      "p": [
+        314.39,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.5",
+      "name": "I.5",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "5"
+    },
+    {
+      "p": [
+        337.85,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.7",
+      "name": "I.7",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "7"
+    },
+    {
+      "p": [
+        361.32,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.9",
+      "name": "I.9",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "9"
+    },
+    {
+      "p": [
+        384.79,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.11",
+      "name": "I.11",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "11"
+    },
+    {
+      "p": [
+        408.25,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.13",
+      "name": "I.13",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "13"
+    },
+    {
+      "p": [
+        431.72,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.15",
+      "name": "I.15",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "15"
+    },
+    {
+      "p": [
+        455.19,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.17",
+      "name": "I.17",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "17"
+    },
+    {
+      "p": [
+        197.05,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.2",
+      "name": "I.2",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "2"
+    },
+    {
+      "p": [
+        173.59,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.4",
+      "name": "I.4",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "4"
+    },
+    {
+      "p": [
+        150.12,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.6",
+      "name": "I.6",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "6"
+    },
+    {
+      "p": [
+        126.65,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.8",
+      "name": "I.8",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "8"
+    },
+    {
+      "p": [
+        103.19,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.10",
+      "name": "I.10",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "10"
+    },
+    {
+      "p": [
+        79.72,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.12",
+      "name": "I.12",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "12"
+    },
+    {
+      "p": [
+        56.25,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.14",
+      "name": "I.14",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "14"
+    },
+    {
+      "p": [
+        32.79,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.16",
+      "name": "I.16",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "16"
+    },
+    {
+      "p": [
+        9.32,
+        310,
+        0
+      ],
+      "id": "VVIP-A_I.18",
+      "name": "I.18",
+      "category": "VVIP-A",
+      "row": "I.",
+      "col": "18"
+    },
+    {
+      "p": [
+        267.45,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.1",
+      "name": "K.1",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "1"
+    },
+    {
+      "p": [
+        290.92,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.3",
+      "name": "K.3",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "3"
+    },
+    {
+      "p": [
+        314.39,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.5",
+      "name": "K.5",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "5"
+    },
+    {
+      "p": [
+        337.85,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.7",
+      "name": "K.7",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "7"
+    },
+    {
+      "p": [
+        361.32,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.9",
+      "name": "K.9",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "9"
+    },
+    {
+      "p": [
+        384.79,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.11",
+      "name": "K.11",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "11"
+    },
+    {
+      "p": [
+        408.25,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.13",
+      "name": "K.13",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "13"
+    },
+    {
+      "p": [
+        431.72,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.15",
+      "name": "K.15",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "15"
+    },
+    {
+      "p": [
+        455.19,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.17",
+      "name": "K.17",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "17"
+    },
+    {
+      "p": [
+        197.05,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.2",
+      "name": "K.2",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "2"
+    },
+    {
+      "p": [
+        173.59,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.4",
+      "name": "K.4",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "4"
+    },
+    {
+      "p": [
+        150.12,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.6",
+      "name": "K.6",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "6"
+    },
+    {
+      "p": [
+        126.65,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.8",
+      "name": "K.8",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "8"
+    },
+    {
+      "p": [
+        103.19,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.10",
+      "name": "K.10",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "10"
+    },
+    {
+      "p": [
+        79.72,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.12",
+      "name": "K.12",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "12"
+    },
+    {
+      "p": [
+        56.25,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.14",
+      "name": "K.14",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "14"
+    },
+    {
+      "p": [
+        32.79,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.16",
+      "name": "K.16",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "16"
+    },
+    {
+      "p": [
+        9.32,
+        340,
+        0
+      ],
+      "id": "VVIP-A_K.18",
+      "name": "K.18",
+      "category": "VVIP-A",
+      "row": "K.",
+      "col": "18"
+    },
+    {
+      "p": [
+        267.45,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.1",
+      "name": "L.1",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "1"
+    },
+    {
+      "p": [
+        290.92,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.3",
+      "name": "L.3",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "3"
+    },
+    {
+      "p": [
+        314.39,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.5",
+      "name": "L.5",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "5"
+    },
+    {
+      "p": [
+        337.85,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.7",
+      "name": "L.7",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "7"
+    },
+    {
+      "p": [
+        361.32,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.9",
+      "name": "L.9",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "9"
+    },
+    {
+      "p": [
+        384.79,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.11",
+      "name": "L.11",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "11"
+    },
+    {
+      "p": [
+        408.25,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.13",
+      "name": "L.13",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "13"
+    },
+    {
+      "p": [
+        431.72,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.15",
+      "name": "L.15",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "15"
+    },
+    {
+      "p": [
+        455.19,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.17",
+      "name": "L.17",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "17"
+    },
+    {
+      "p": [
+        197.05,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.2",
+      "name": "L.2",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "2"
+    },
+    {
+      "p": [
+        173.59,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.4",
+      "name": "L.4",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "4"
+    },
+    {
+      "p": [
+        150.12,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.6",
+      "name": "L.6",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "6"
+    },
+    {
+      "p": [
+        126.65,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.8",
+      "name": "L.8",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "8"
+    },
+    {
+      "p": [
+        103.19,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.10",
+      "name": "L.10",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "10"
+    },
+    {
+      "p": [
+        79.72,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.12",
+      "name": "L.12",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "12"
+    },
+    {
+      "p": [
+        56.25,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.14",
+      "name": "L.14",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "14"
+    },
+    {
+      "p": [
+        32.79,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.16",
+      "name": "L.16",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "16"
+    },
+    {
+      "p": [
+        9.32,
+        370,
+        0
+      ],
+      "id": "VVIP-A_L.18",
+      "name": "L.18",
+      "category": "VVIP-A",
+      "row": "L.",
+      "col": "18"
+    },
+    {
+      "p": [
+        267.45,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.1",
+      "name": "N.1",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "1"
+    },
+    {
+      "p": [
+        290.92,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.3",
+      "name": "N.3",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "3"
+    },
+    {
+      "p": [
+        314.39,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.5",
+      "name": "N.5",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "5"
+    },
+    {
+      "p": [
+        337.85,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.7",
+      "name": "N.7",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "7"
+    },
+    {
+      "p": [
+        361.32,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.9",
+      "name": "N.9",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "9"
+    },
+    {
+      "p": [
+        384.79,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.11",
+      "name": "N.11",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "11"
+    },
+    {
+      "p": [
+        408.25,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.13",
+      "name": "N.13",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "13"
+    },
+    {
+      "p": [
+        431.72,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.15",
+      "name": "N.15",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "15"
+    },
+    {
+      "p": [
+        197.05,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.2",
+      "name": "N.2",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "2"
+    },
+    {
+      "p": [
+        173.59,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.4",
+      "name": "N.4",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "4"
+    },
+    {
+      "p": [
+        150.12,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.6",
+      "name": "N.6",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "6"
+    },
+    {
+      "p": [
+        126.65,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.8",
+      "name": "N.8",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "8"
+    },
+    {
+      "p": [
+        103.19,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.10",
+      "name": "N.10",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "10"
+    },
+    {
+      "p": [
+        79.72,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.12",
+      "name": "N.12",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "12"
+    },
+    {
+      "p": [
+        56.25,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.14",
+      "name": "N.14",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "14"
+    },
+    {
+      "p": [
+        32.79,
+        430,
+        0
+      ],
+      "id": "VVIP-A_N.16",
+      "name": "N.16",
+      "category": "VVIP-A",
+      "row": "N.",
+      "col": "16"
+    },
+    {
+      "p": [
+        267.45,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.1",
+      "name": "O.1",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "1"
+    },
+    {
+      "p": [
+        290.92,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.3",
+      "name": "O.3",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "3"
+    },
+    {
+      "p": [
+        314.39,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.5",
+      "name": "O.5",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "5"
+    },
+    {
+      "p": [
+        337.85,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.7",
+      "name": "O.7",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "7"
+    },
+    {
+      "p": [
+        361.32,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.9",
+      "name": "O.9",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "9"
+    },
+    {
+      "p": [
+        384.79,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.11",
+      "name": "O.11",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "11"
+    },
+    {
+      "p": [
+        408.25,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.13",
+      "name": "O.13",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "13"
+    },
+    {
+      "p": [
+        431.72,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.15",
+      "name": "O.15",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "15"
+    },
+    {
+      "p": [
+        197.05,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.2",
+      "name": "O.2",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "2"
+    },
+    {
+      "p": [
+        173.59,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.4",
+      "name": "O.4",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "4"
+    },
+    {
+      "p": [
+        150.12,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.6",
+      "name": "O.6",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "6"
+    },
+    {
+      "p": [
+        126.65,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.8",
+      "name": "O.8",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "8"
+    },
+    {
+      "p": [
+        103.19,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.10",
+      "name": "O.10",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "10"
+    },
+    {
+      "p": [
+        79.72,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.12",
+      "name": "O.12",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "12"
+    },
+    {
+      "p": [
+        56.25,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.14",
+      "name": "O.14",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "14"
+    },
+    {
+      "p": [
+        32.79,
+        460,
+        0
+      ],
+      "id": "VVIP-A_O.16",
+      "name": "O.16",
+      "category": "VVIP-A",
+      "row": "O.",
+      "col": "16"
+    },
+    {
+      "p": [
+        267.45,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.1",
+      "name": "P.1",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "1"
+    },
+    {
+      "p": [
+        290.92,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.3",
+      "name": "P.3",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "3"
+    },
+    {
+      "p": [
+        314.39,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.5",
+      "name": "P.5",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "5"
+    },
+    {
+      "p": [
+        337.85,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.7",
+      "name": "P.7",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "7"
+    },
+    {
+      "p": [
+        361.32,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.9",
+      "name": "P.9",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "9"
+    },
+    {
+      "p": [
+        384.79,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.11",
+      "name": "P.11",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "11"
+    },
+    {
+      "p": [
+        408.25,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.13",
+      "name": "P.13",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "13"
+    },
+    {
+      "p": [
+        431.72,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.15",
+      "name": "P.15",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "15"
+    },
+    {
+      "p": [
+        197.05,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.2",
+      "name": "P.2",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "2"
+    },
+    {
+      "p": [
+        173.59,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.4",
+      "name": "P.4",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "4"
+    },
+    {
+      "p": [
+        150.12,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.6",
+      "name": "P.6",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "6"
+    },
+    {
+      "p": [
+        126.65,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.8",
+      "name": "P.8",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "8"
+    },
+    {
+      "p": [
+        103.19,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.10",
+      "name": "P.10",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "10"
+    },
+    {
+      "p": [
+        79.72,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.12",
+      "name": "P.12",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "12"
+    },
+    {
+      "p": [
+        56.25,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.14",
+      "name": "P.14",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "14"
+    },
+    {
+      "p": [
+        32.79,
+        490,
+        0
+      ],
+      "id": "VVIP-A_P.16",
+      "name": "P.16",
+      "category": "VVIP-A",
+      "row": "P.",
+      "col": "16"
+    }
+  ],
+  "size": [
+    484.5,
+    520
+  ],
+  "offset": [
+    149.68,
+    320
+  ],
+  "annotations": [
+    {
+      "id": "background",
+      "type": "rectangle",
+      "style": {
+        "backgroundImage": "NB_VVIP-A_AREA@3x.png"
+      },
+      "position": {
+        "x": 0,
+        "y": 0,
+        "width": 750,
+        "height": 1000,
+        "type": "fix",
+        "z": -2
+      }
+    }
+  ]
+}

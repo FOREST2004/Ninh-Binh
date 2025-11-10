@@ -1,0 +1,716 @@
+{
+  "name": "Sân vận động Ninh Bình",
+  "identifier": "SVDNB",
+  "size": [
+    1025,
+    800
+  ],
+  "style": {
+    "color": "#ffffff",
+    "image": "layout.png",
+    "size": [
+      1025,
+      800
+    ],
+    "xy": [
+      0,
+      0
+    ]
+  },
+  "layout": [
+    {
+      "id": "A4-T2",
+      "name": "Khán đài A4 - Tầng 2",
+      "points": [
+        682.5,
+        722,
+        879.29,
+        722,
+        857.12,
+        678,
+        682.5,
+        678,
+        682.5,
+        722
+      ],
+      "style": {
+        "color": "#ffde16"
+      },
+      "categories": [
+        {
+          "id": "A4-T2",
+          "product": {
+            "name": "A4-T2",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "4",
+            "floor": 2,
+            "quota": 478,
+            "price": 30000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A4-T2.json"
+    },
+    {
+      "id": "A6-T2",
+      "name": "Khán đài A6 - Tầng 2",
+      "points": [
+        881.47,
+        721.88,
+        1002.92,
+        600.42,
+        970,
+        567.5,
+        859.41,
+        678.09,
+        881.47,
+        721.88
+      ],
+      "style": {
+        "color": "#00aeef"
+      },
+      "categories": [
+        {
+          "id": "A6-T2",
+          "product": {
+            "name": "A6-T2",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "6",
+            "floor": 2,
+            "quota": 517,
+            "price": 30000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A6-T2.json"
+    },
+    {
+      "id": "A3-T2",
+      "name": "Khán đài A3 - Tầng 2",
+      "points": [
+        351.5,
+        678,
+        170.51,
+        678,
+        148.34,
+        722,
+        351.5,
+        722,
+        351.5,
+        678
+      ],
+      "style": {
+        "color": "#ffde16"
+      },
+      "categories": [
+        {
+          "id": "A3-T2",
+          "product": {
+            "name": "A3-T2",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "3",
+            "floor": 2,
+            "quota": 447,
+            "price": 30000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A3-T2.json"
+    },
+    {
+      "id": "A6-T1",
+      "name": "Khán đài A6 - Tầng 1",
+      "points": [
+        836.58,
+        648.12,
+        942.3,
+        542.4,
+        893.51,
+        493.61,
+        807.53,
+        579.58,
+        836.58,
+        648.12
+      ],
+      "style": {
+        "color": "#00aeef"
+      },
+      "categories": [
+        {
+          "id": "A6-T1",
+          "product": {
+            "name": "A6-T1",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "6",
+            "floor": 1,
+            "quota": 879,
+            "price": 30000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A6-T1.json"
+    },
+    {
+      "id": "A5-T1",
+      "name": "Khán đài A5 - Tầng 1",
+      "points": [
+        220.09,
+        579.6,
+        129,
+        488.5,
+        79.94,
+        537.56,
+        190.89,
+        648.52,
+        220.09,
+        579.6
+      ],
+      "style": {
+        "color": "#00aeef"
+      },
+      "categories": [
+        {
+          "id": "A5-T1",
+          "product": {
+            "name": "A5-T1",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "5",
+            "floor": 1,
+            "quota": 926,
+            "price": 30000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A5-T1.json"
+    },
+    {
+      "id": "A5-T2",
+      "name": "Khán đài A5 - Tầng 2",
+      "points": [
+        168.63,
+        677.3,
+        53.41,
+        562.09,
+        19.99,
+        595.51,
+        146.23,
+        721.75,
+        168.63,
+        677.3
+      ],
+      "style": {
+        "color": "#00aeef"
+      },
+      "categories": [
+        {
+          "id": "A5-T2",
+          "product": {
+            "name": "A5-T2",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "5",
+            "floor": 2,
+            "quota": 532,
+            "price": 30000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A5-T2.json"
+    },
+    {
+      "id": "A3-T1",
+      "name": "Khán đài A3 - Tầng 1",
+      "points": [
+        324.5,
+        580,
+        222.1,
+        580,
+        192.86,
+        649,
+        324.5,
+        649,
+        324.5,
+        580
+      ],
+      "style": {
+        "color": "#ffde16"
+      },
+      "categories": [
+        {
+          "id": "A3-T1",
+          "product": {
+            "name": "A3-T1",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "3",
+            "floor": 1,
+            "quota": 761,
+            "price": 68000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A3-T1.json"
+    },
+    {
+      "id": "A4-T1",
+      "name": "Khán đài A4 - Tầng 1",
+      "points": [
+        710.5,
+        649,
+        834.77,
+        649,
+        805.54,
+        580,
+        710.5,
+        580,
+        710.5,
+        649
+      ],
+      "style": {
+        "color": "#ffde16"
+      },
+      "categories": [
+        {
+          "id": "A4-T1",
+          "product": {
+            "name": "A4-T1",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "4",
+            "floor": 1,
+            "quota": 805,
+            "price": 68000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A4-T1.json"
+    },
+    {
+      "id": "B1",
+      "name": "Khán đài B1",
+      "points": [
+        143.5,
+        61,
+        270.5,
+        61,
+        270.5,
+        130,
+        143.5,
+        130,
+        143.5,
+        61,
+        143.5,
+        61
+      ],
+      "style": {
+        "color": "#2170b8"
+      },
+      "categories": [
+        {
+          "id": "B1",
+          "product": {
+            "name": "B1",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "1",
+            "floor": 1,
+            "quota": 167,
+            "price": 20000
+          }
+        }
+      ]
+    },
+    {
+      "id": "B5",
+      "name": "Khán đài B5",
+      "points": [
+        750.5,
+        61,
+        881.5,
+        61,
+        881.5,
+        130,
+        750.5,
+        130,
+        750.5,
+        61,
+        750.5,
+        61
+      ],
+      "style": {
+        "color": "#2170b8"
+      },
+      "categories": [
+        {
+          "id": "B5",
+          "product": {
+            "name": "B5",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "5",
+            "floor": 1,
+            "quota": 166,
+            "price": 20000
+          }
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "Khán đài B2",
+      "points": [
+        272.5,
+        61,
+        389.5,
+        61,
+        389.5,
+        130,
+        272.5,
+        130,
+        272.5,
+        61,
+        272.5,
+        61
+      ],
+      "style": {
+        "color": "#6bb380"
+      },
+      "categories": [
+        {
+          "id": "B2",
+          "product": {
+            "name": "B2",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "2",
+            "floor": 1,
+            "quota": 440,
+            "price": 20000
+          }
+        }
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "Khán đài B4",
+      "points": [
+        639.5,
+        61,
+        748.5,
+        61,
+        748.5,
+        130,
+        639.5,
+        130,
+        639.5,
+        61,
+        639.5,
+        61
+      ],
+      "style": {
+        "color": "#6bb380"
+      },
+      "categories": [
+        {
+          "id": "B4",
+          "product": {
+            "name": "B4",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "4",
+            "floor": 1,
+            "quota": 440,
+            "price": 20000
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-T1",
+      "name": "Khán đài A2 - Tầng 1",
+      "points": [
+        608.5,
+        580,
+        708.5,
+        580,
+        708.5,
+        649,
+        608.5,
+        649,
+        608.5,
+        580,
+        608.5,
+        580
+      ],
+      "style": {
+        "color": "#945da6"
+      },
+      "categories": [
+        {
+          "id": "A2-T1",
+          "product": {
+            "name": "A2-T1",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "2",
+            "floor": 1,
+            "quota": 619,
+            "price": 68000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A2-T1.json"
+    },
+    {
+      "id": "VVIP-C",
+      "name": "Khu vực VVIP-C",
+      "points": [
+        554.5,
+        580,
+        606.5,
+        580,
+        606.5,
+        649,
+        554.5,
+        649,
+        554.5,
+        580,
+        554.5,
+        580
+      ],
+      "style": {
+        "color": "#ed1c24"
+      },
+      "categories": [
+        {
+          "id": "VVIP-C",
+          "product": {
+            "name": "VVIP-C",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "VIP",
+            "floor": 1,
+            "quota": 188,
+            "price": 120000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "VVIP-C.json"
+    },
+    {
+      "id": "A1-T1",
+      "name": "Khán đài A1 - Tầng 1",
+      "points": [
+        326.5,
+        580,
+        427.5,
+        580,
+        427.5,
+        649,
+        326.5,
+        649,
+        326.5,
+        580,
+        326.5,
+        580
+      ],
+      "style": {
+        "color": "#945da6"
+      },
+      "categories": [
+        {
+          "id": "A1-T1",
+          "product": {
+            "name": "A1-T1",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "1",
+            "floor": 1,
+            "quota": 619,
+            "price": 68000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A1-T1.json"
+    },
+    {
+      "id": "VVIP-B",
+      "name": "Khu vực VVIP-B",
+      "points": [
+        429.5,
+        580,
+        487.5,
+        580,
+        487.5,
+        649,
+        429.5,
+        649,
+        429.5,
+        580,
+        429.5,
+        580
+      ],
+      "style": {
+        "color": "#ed1c24"
+      },
+      "categories": [
+        {
+          "id": "VVIP-B",
+          "product": {
+            "name": "VVIP-B",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "VIP",
+            "floor": 1,
+            "quota": 188,
+            "price": 120000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "VVIP-B.json"
+    },
+    {
+      "id": "B3",
+      "name": "Khán đài B3",
+      "points": [
+        391.5,
+        61,
+        637.5,
+        61,
+        637.5,
+        130,
+        391.5,
+        130,
+        391.5,
+        61,
+        391.5,
+        61
+      ],
+      "style": {
+        "color": "#f1592a"
+      },
+      "categories": [
+        {
+          "id": "B3",
+          "product": {
+            "name": "B3",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "3",
+            "floor": 1,
+            "quota": 850,
+            "price": 20000
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-T2",
+      "name": "Khán đài A2 - Tầng 2",
+      "points": [
+        520.5,
+        678,
+        680.5,
+        678,
+        680.5,
+        722,
+        520.5,
+        722,
+        520.5,
+        678,
+        520.5,
+        678
+      ],
+      "style": {
+        "color": "#945da6"
+      },
+      "categories": [
+        {
+          "id": "A2-T2",
+          "product": {
+            "name": "A2-T2",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "2",
+            "floor": 2,
+            "quota": 612,
+            "price": 30000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A2-T2.json"
+    },
+    {
+      "id": "A1-T2",
+      "name": "Khán đài A1 - Tầng 2",
+      "points": [
+        353.5,
+        678,
+        518.5,
+        678,
+        518.5,
+        722,
+        353.5,
+        722,
+        353.5,
+        678,
+        353.5,
+        678
+      ],
+      "style": {
+        "color": "#945da6"
+      },
+      "categories": [
+        {
+          "id": "A1-T2",
+          "product": {
+            "name": "A1-T2",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "1",
+            "floor": 2,
+            "quota": 734,
+            "price": 30000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "A1-T2.json"
+    },
+    {
+      "id": "VVIP-A",
+      "name": "Khu vực VVIP-A",
+      "points": [
+        489.5,
+        580,
+        552.5,
+        580,
+        552.5,
+        649,
+        489.5,
+        649,
+        489.5,
+        580,
+        489.5,
+        580
+      ],
+      "style": {
+        "color": "#ed1c24"
+      },
+      "categories": [
+        {
+          "id": "VVIP-A",
+          "product": {
+            "name": "VVIP-A",
+            "image": "phu-dong-fc-logo.png",
+            "gate": "VIP",
+            "floor": 1,
+            "quota": 192,
+            "price": 500000,
+            "seat": true
+          }
+        }
+      ],
+      "file": "VVIP-A.json"
+    }
+  ]
+}
